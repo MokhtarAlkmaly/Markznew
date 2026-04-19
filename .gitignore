@@ -1,0 +1,7 @@
+echo "# Markznew" >> README.md 
+git init 
+git add README.md 
+git commit -m "Initial commit - Capacitor project" 
+git remote add origin https://github.com/USERNAME/REPO-NAME.git
+git branch -M main
+git push -u origin main
